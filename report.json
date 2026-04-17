@@ -1,0 +1,700 @@
+{
+  "total": 138,
+  "have_count": 111,
+  "miss_count": 27,
+  "have": [
+    {
+      "cn": "哈兰德",
+      "en": "Erling Haaland",
+      "status": "Wiki"
+    },
+    {
+      "cn": "德布劳内",
+      "en": "Kevin De Bruyne",
+      "status": "Wiki"
+    },
+    {
+      "cn": "福登",
+      "en": "Phil Foden",
+      "status": "Wiki"
+    },
+    {
+      "cn": "罗德里",
+      "en": "Rodri",
+      "status": "Wiki"
+    },
+    {
+      "cn": "B席",
+      "en": "Bernardo Silva",
+      "status": "Wiki"
+    },
+    {
+      "cn": "斯通斯",
+      "en": "John Stones",
+      "status": "Wiki"
+    },
+    {
+      "cn": "鲁本·迪亚斯",
+      "en": "Ruben Dias",
+      "status": "Wiki"
+    },
+    {
+      "cn": "格瓦迪奥尔",
+      "en": "Josko Gvardiol",
+      "status": "Wiki"
+    },
+    {
+      "cn": "沃克",
+      "en": "Kyle Walker",
+      "status": "Wiki"
+    },
+    {
+      "cn": "埃德森",
+      "en": "Ederson",
+      "status": "Wiki"
+    },
+    {
+      "cn": "格拉利什",
+      "en": "Jack Grealish",
+      "status": "Wiki"
+    },
+    {
+      "cn": "萨卡",
+      "en": "Bukayo Saka",
+      "status": "exists"
+    },
+    {
+      "cn": "厄德高",
+      "en": "Martin Odegaard",
+      "status": "exists"
+    },
+    {
+      "cn": "马丁内利",
+      "en": "Gabriel Martinelli",
+      "status": "Wiki"
+    },
+    {
+      "cn": "加布里埃尔",
+      "en": "Gabriel Magalhaes",
+      "status": "Baike"
+    },
+    {
+      "cn": "萨利巴",
+      "en": "William Saliba",
+      "status": "Baike"
+    },
+    {
+      "cn": "哈弗茨",
+      "en": "Kai Havertz",
+      "status": "Baike"
+    },
+    {
+      "cn": "热苏斯",
+      "en": "Gabriel Jesus",
+      "status": "Baike"
+    },
+    {
+      "cn": "特罗萨德",
+      "en": "Leandro Trossard",
+      "status": "Baike"
+    },
+    {
+      "cn": "拉亚",
+      "en": "David Raya",
+      "status": "Baike"
+    },
+    {
+      "cn": "廷贝尔",
+      "en": "Jurrien Timber",
+      "status": "Baike"
+    },
+    {
+      "cn": "萨拉赫",
+      "en": "Mohamed Salah",
+      "status": "Baike"
+    },
+    {
+      "cn": "范戴克",
+      "en": "Virgil van Dijk",
+      "status": "Baike"
+    },
+    {
+      "cn": "阿诺德",
+      "en": "Trent Alexander-Arnold",
+      "status": "Wiki"
+    },
+    {
+      "cn": "迪亚斯",
+      "en": "Luis Diaz",
+      "status": "Wiki"
+    },
+    {
+      "cn": "阿利松",
+      "en": "Alisson Becker",
+      "status": "Baike"
+    },
+    {
+      "cn": "赫拉芬贝赫",
+      "en": "Ryan Gravenberch",
+      "status": "Baike"
+    },
+    {
+      "cn": "加克波",
+      "en": "Cody Gakpo",
+      "status": "Baike"
+    },
+    {
+      "cn": "若塔",
+      "en": "Diogo Jota",
+      "status": "Wiki"
+    },
+    {
+      "cn": "努涅斯",
+      "en": "Darwin Nunez",
+      "status": "Baike"
+    },
+    {
+      "cn": "科纳特",
+      "en": "Ibrahima Konate",
+      "status": "Baike"
+    },
+    {
+      "cn": "帕尔默",
+      "en": "Cole Palmer",
+      "status": "Wiki"
+    },
+    {
+      "cn": "恩佐",
+      "en": "Enzo Fernandez",
+      "status": "Baike"
+    },
+    {
+      "cn": "凯塞多",
+      "en": "Moises Caicedo",
+      "status": "Baike"
+    },
+    {
+      "cn": "杰克逊",
+      "en": "Nicolas Jackson",
+      "status": "Wiki"
+    },
+    {
+      "cn": "恩昆库",
+      "en": "Christopher Nkunku",
+      "status": "Baike"
+    },
+    {
+      "cn": "霍伊伦",
+      "en": "Rasmus Hojlund",
+      "status": "Wiki"
+    },
+    {
+      "cn": "奥纳纳",
+      "en": "Andre Onana",
+      "status": "Wiki"
+    },
+    {
+      "cn": "加纳乔",
+      "en": "Alejandro Garnacho",
+      "status": "Wiki"
+    },
+    {
+      "cn": "约罗",
+      "en": "Leny Yoro",
+      "status": "Wiki"
+    },
+    {
+      "cn": "德里赫特",
+      "en": "Matthijs de Ligt",
+      "status": "Wiki"
+    },
+    {
+      "cn": "齐尔克泽",
+      "en": "Joshua Zirkzee",
+      "status": "Wiki"
+    },
+    {
+      "cn": "达洛特",
+      "en": "Diogo Dalot",
+      "status": "Wiki"
+    },
+    {
+      "cn": "利马",
+      "en": "Lisandro Martinez",
+      "status": "Wiki"
+    },
+    {
+      "cn": "芒特",
+      "en": "Mason Mount",
+      "status": "Wiki"
+    },
+    {
+      "cn": "孙兴慜",
+      "en": "Son Heung-min",
+      "status": "Wiki"
+    },
+    {
+      "cn": "麦迪逊",
+      "en": "James Maddison",
+      "status": "Baike"
+    },
+    {
+      "cn": "维卡里奥",
+      "en": "Guglielmo Vicario",
+      "status": "Wiki"
+    },
+    {
+      "cn": "约翰逊",
+      "en": "Brennan Johnson",
+      "status": "Baike"
+    },
+    {
+      "cn": "波罗",
+      "en": "Pedro Porro",
+      "status": "Baike"
+    },
+    {
+      "cn": "戈登",
+      "en": "Anthony Gordon",
+      "status": "Baike"
+    },
+    {
+      "cn": "吉马良斯",
+      "en": "Bruno Guimaraes",
+      "status": "Baike"
+    },
+    {
+      "cn": "卡什",
+      "en": "Matty Cash",
+      "status": "Wiki"
+    },
+    {
+      "cn": "罗杰斯",
+      "en": "Morgan Rogers",
+      "status": "Baike"
+    },
+    {
+      "cn": "鲁滨逊",
+      "en": "Antonee Robinson",
+      "status": "Baike"
+    },
+    {
+      "cn": "维尼修斯",
+      "en": "Vinicius Junior",
+      "status": "Wiki"
+    },
+    {
+      "cn": "贝林厄姆",
+      "en": "Jude Bellingham",
+      "status": "Wiki"
+    },
+    {
+      "cn": "姆巴佩",
+      "en": "Kylian Mbappe",
+      "status": "Wiki"
+    },
+    {
+      "cn": "巴尔韦德",
+      "en": "Federico Valverde",
+      "status": "Wiki"
+    },
+    {
+      "cn": "楚阿梅尼",
+      "en": "Aurelien Tchouameni",
+      "status": "Wiki"
+    },
+    {
+      "cn": "亚马尔",
+      "en": "Lamine Yamal",
+      "status": "Wiki"
+    },
+    {
+      "cn": "卡瓦哈尔",
+      "en": "Dani Carvajal",
+      "status": "Wiki"
+    },
+    {
+      "cn": "库尔图瓦",
+      "en": "Thibaut Courtois",
+      "status": "Wiki"
+    },
+    {
+      "cn": "吕迪格",
+      "en": "Antonio Rudiger",
+      "status": "Baike"
+    },
+    {
+      "cn": "莱万",
+      "en": "Robert Lewandowski",
+      "status": "Baike"
+    },
+    {
+      "cn": "佩德里",
+      "en": "Pedri",
+      "status": "Wiki"
+    },
+    {
+      "cn": "加维",
+      "en": "Gavi",
+      "status": "Wiki"
+    },
+    {
+      "cn": "拉菲尼亚",
+      "en": "Raphinha",
+      "status": "Wiki"
+    },
+    {
+      "cn": "费尔明",
+      "en": "Fermin Lopez",
+      "status": "Wiki"
+    },
+    {
+      "cn": "库巴尔西",
+      "en": "Pau Cubarsi",
+      "status": "Wiki"
+    },
+    {
+      "cn": "奥尔莫",
+      "en": "Dani Olmo",
+      "status": "Wiki"
+    },
+    {
+      "cn": "特尔施特根",
+      "en": "Marc-Andre ter Stegen",
+      "status": "Wiki"
+    },
+    {
+      "cn": "孔德",
+      "en": "Jules Kounde",
+      "status": "Wiki"
+    },
+    {
+      "cn": "凯恩",
+      "en": "Harry Kane",
+      "status": "Wiki"
+    },
+    {
+      "cn": "穆西亚拉",
+      "en": "Jamal Musiala",
+      "status": "Wiki"
+    },
+    {
+      "cn": "维尔茨",
+      "en": "Florian Wirtz",
+      "status": "Wiki"
+    },
+    {
+      "cn": "萨内",
+      "en": "Leroy Sane",
+      "status": "Wiki"
+    },
+    {
+      "cn": "基米希",
+      "en": "Joshua Kimmich",
+      "status": "Wiki"
+    },
+    {
+      "cn": "金玟哉",
+      "en": "Min-jae Kim",
+      "status": "Wiki"
+    },
+    {
+      "cn": "于帕梅卡诺",
+      "en": "Dayot Upamecano",
+      "status": "Wiki"
+    },
+    {
+      "cn": "格纳布里",
+      "en": "Serge Gnabry",
+      "status": "Wiki"
+    },
+    {
+      "cn": "穆勒",
+      "en": "Thomas Muller",
+      "status": "Wiki"
+    },
+    {
+      "cn": "诺伊尔",
+      "en": "Manuel Neuer",
+      "status": "Wiki"
+    },
+    {
+      "cn": "戴维斯",
+      "en": "Alphonso Davies",
+      "status": "Wiki"
+    },
+    {
+      "cn": "科贝尔",
+      "en": "Gregor Kobel",
+      "status": "Baike"
+    },
+    {
+      "cn": "西蒙斯",
+      "en": "Xavi Simons",
+      "status": "Baike"
+    },
+    {
+      "cn": "巴雷拉",
+      "en": "Nicolo Barella",
+      "status": "Wiki"
+    },
+    {
+      "cn": "恰尔汗奥卢",
+      "en": "Hakan Calhanoglu",
+      "status": "Wiki"
+    },
+    {
+      "cn": "巴斯托尼",
+      "en": "Alessandro Bastoni",
+      "status": "Wiki"
+    },
+    {
+      "cn": "迪马尔科",
+      "en": "Federico Dimarco",
+      "status": "Wiki"
+    },
+    {
+      "cn": "普利西奇",
+      "en": "Christian Pulisic",
+      "status": "Wiki"
+    },
+    {
+      "cn": "莱奥",
+      "en": "Rafael Leao",
+      "status": "Wiki"
+    },
+    {
+      "cn": "特奥",
+      "en": "Theo Hernandez",
+      "status": "Wiki"
+    },
+    {
+      "cn": "迈尼昂",
+      "en": "Mike Maignan",
+      "status": "Wiki"
+    },
+    {
+      "cn": "奥斯梅恩",
+      "en": "Victor Osimhen",
+      "status": "Wiki"
+    },
+    {
+      "cn": "K77",
+      "en": "Khvicha Kvaratskhelia",
+      "status": "Wiki"
+    },
+    {
+      "cn": "弗拉霍维奇",
+      "en": "Dusan Vlahovic",
+      "status": "Wiki"
+    },
+    {
+      "cn": "基耶萨",
+      "en": "Federico Chiesa",
+      "status": "Wiki"
+    },
+    {
+      "cn": "伊尔迪兹",
+      "en": "Kenan Yildiz",
+      "status": "Wiki"
+    },
+    {
+      "cn": "登贝莱",
+      "en": "Ousmane Dembele",
+      "status": "Wiki"
+    },
+    {
+      "cn": "巴尔科拉",
+      "en": "Bradley Barcola",
+      "status": "Wiki"
+    },
+    {
+      "cn": "哈基米",
+      "en": "Achraf Hakimi",
+      "status": "Wiki"
+    },
+    {
+      "cn": "多纳鲁马",
+      "en": "Gianluigi Donnarumma",
+      "status": "Wiki"
+    },
+    {
+      "cn": "马尔基尼奥斯",
+      "en": "Marquinhos",
+      "status": "Wiki"
+    },
+    {
+      "cn": "努诺·门德斯",
+      "en": "Nuno Mendes",
+      "status": "Wiki"
+    },
+    {
+      "cn": "拉莫斯",
+      "en": "Goncalo Ramos",
+      "status": "Baike"
+    },
+    {
+      "cn": "李刚仁",
+      "en": "Kang-in Lee",
+      "status": "Wiki"
+    },
+    {
+      "cn": "若昂·内维斯",
+      "en": "Joao Neves",
+      "status": "Baike"
+    },
+    {
+      "cn": "C罗",
+      "en": "Cristiano Ronaldo",
+      "status": "Baike"
+    },
+    {
+      "cn": "梅西",
+      "en": "Lionel Messi",
+      "status": "Baike"
+    },
+    {
+      "cn": "内马尔",
+      "en": "Neymar Jr",
+      "status": "Wiki"
+    }
+  ],
+  "miss": [
+    {
+      "cn": "多库",
+      "en": "Jeremy Doku",
+      "status": ""
+    },
+    {
+      "cn": "赖斯",
+      "en": "Declan Rice",
+      "status": ""
+    },
+    {
+      "cn": "索博斯洛伊",
+      "en": "Dominik Szoboszlai",
+      "status": ""
+    },
+    {
+      "cn": "麦卡利斯特",
+      "en": "Alexis Mac Allister",
+      "status": ""
+    },
+    {
+      "cn": "内托",
+      "en": "Pedro Neto",
+      "status": ""
+    },
+    {
+      "cn": "科尔维尔",
+      "en": "Levi Colwill",
+      "status": ""
+    },
+    {
+      "cn": "桑乔",
+      "en": "Jadon Sancho",
+      "status": ""
+    },
+    {
+      "cn": "拉什福德",
+      "en": "Marcus Rashford",
+      "status": ""
+    },
+    {
+      "cn": "B费",
+      "en": "Bruno Fernandes",
+      "status": ""
+    },
+    {
+      "cn": "梅努",
+      "en": "Kobbie Mainoo",
+      "status": ""
+    },
+    {
+      "cn": "范德文",
+      "en": "Micky van de Ven",
+      "status": ""
+    },
+    {
+      "cn": "索兰克",
+      "en": "Dominic Solanke",
+      "status": ""
+    },
+    {
+      "cn": "理查利森",
+      "en": "Richarlison",
+      "status": ""
+    },
+    {
+      "cn": "库卢",
+      "en": "Dejan Kulusevski",
+      "status": ""
+    },
+    {
+      "cn": "伊萨克",
+      "en": "Alexander Isak",
+      "status": ""
+    },
+    {
+      "cn": "沃特金斯",
+      "en": "Ollie Watkins",
+      "status": ""
+    },
+    {
+      "cn": "马塔塔",
+      "en": "Jean-Philippe Mateta",
+      "status": ""
+    },
+    {
+      "cn": "埃泽",
+      "en": "Eberechi Eze",
+      "status": ""
+    },
+    {
+      "cn": "奥纳纳(埃弗顿)",
+      "en": "Amadou Onana",
+      "status": ""
+    },
+    {
+      "cn": "罗德里戈",
+      "en": "Rodrygo Goes",
+      "status": ""
+    },
+    {
+      "cn": "居莱尔",
+      "en": "Arda Guler",
+      "status": ""
+    },
+    {
+      "cn": "恩德里克",
+      "en": "Endrick",
+      "status": ""
+    },
+    {
+      "cn": "布兰特",
+      "en": "Julian Brandt",
+      "status": ""
+    },
+    {
+      "cn": "劳塔罗",
+      "en": "Lautaro Martinez",
+      "status": ""
+    },
+    {
+      "cn": "图拉姆",
+      "en": "Marcus Thuram",
+      "status": ""
+    },
+    {
+      "cn": "维蒂尼亚",
+      "en": "Vitinha",
+      "status": ""
+    },
+    {
+      "cn": "扎伊尔-埃梅里",
+      "en": "Warren Zaire-Emery",
+      "status": ""
+    }
+  ],
+  "generated_at": "2026-04-17 06:45:18"
+}
