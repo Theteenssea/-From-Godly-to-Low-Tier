@@ -1,0 +1,1 @@
+{"name": "football-rank", "version": "1.0.0", "description": "⚽ 从夯到拉 — 足球颜值排行榜", "scripts": {"dev": "python3 server.py", "start": "python3 server.py"}, "dependencies": {"@vercel/blob": "^0.3.0"}}
