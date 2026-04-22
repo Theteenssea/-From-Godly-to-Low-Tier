@@ -402,9 +402,18 @@ async function finishRanking() {
     const result = await resp.json();
     console.log('保存结果:', result);
 
-    // 获取分析数据
+    if (!result.ok) {
+      showToast('❌ 保存失败: ' + (result.error || '未知错误'));
+      return;
+    }
+
+    // 获取分析数据（直接传入 records，避免依赖 blob list）
     showAnalysisLoading();
-    const anaResp = await fetch('/api/analysis?id=' + encodeURIComponent(userId));
+    const anaResp = await fetch('/api/analysis', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ user_id: userId, records: records })
+    });
     const anaData = await anaResp.json();
     renderAnalysis(anaData);
   } catch (err) {

@@ -75,10 +75,25 @@ const CLUB_IN_COUNT = [
 const TIER_SCORE = { hang:5, dingji:4, renshangren:3, npc:2, la:1 };
 
 export default async function handler(req, res) {
+  if (req.method === 'POST') {
+    // POST 模式：直接接收 records，不需要读 blob
+    const { user_id, records } = req.body;
+    if (!user_id || !records || !Array.isArray(records) || records.length === 0) {
+      return res.status(400).json({ error: 'missing user_id or records' });
+    }
+    return res.status(200).json({
+      user_id,
+      time_str: new Date().toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai' }),
+      total_players: records.length,
+      clubs: analyzeClubs(records),
+    });
+  }
+
   if (req.method !== 'GET') {
     return res.status(405).json({ error: 'method not allowed' });
   }
 
+  // GET 模式：从 blob 读取（保留兼容）
   const userId = (req.query.id || '').trim();
   if (!userId) {
     return res.status(400).json({ error: 'missing id' });
@@ -88,14 +103,12 @@ export default async function handler(req, res) {
     const safeId = userId.replace(/[^a-zA-Z0-9_\u4e00-\u9fa5-]/g, '_');
     const prefix = `${safeId}/`;
 
-    // 列出该用户的所有 blob
     const { blobs } = await list({ prefix, token: BLOB_TOKEN });
 
     if (!blobs || blobs.length === 0) {
       return res.status(404).json({ error: 'user not found' });
     }
 
-    // 找最新的记录（按 filename 中的时间戳排序）
     blobs.sort((a, b) => {
       const ta = parseInt(a.pathname.match(/(\d+)\.json$/)?.[1] || '0');
       const tb = parseInt(b.pathname.match(/(\d+)\.json$/)?.[1] || '0');
@@ -103,53 +116,53 @@ export default async function handler(req, res) {
     });
 
     const latest = blobs[0];
-
-    // 读取最新记录内容
     const { url } = await head(latest.url, { token: BLOB_TOKEN });
     const resp = await fetch(url);
     const data = await resp.json();
-
     const records = data.records || [];
-
-    // ===== 与 server.py 完全一致的统计逻辑 =====
-    const clubs = {};
-    for (const r of records) {
-      const name = r.name || '';
-      const tier = r.tier || '';
-      const score = TIER_SCORE[tier] || 0;
-      let club = PLAYER_CLUB[name] || '其他';
-      if (!CLUB_IN_COUNT.includes(club)) club = '其他';
-
-      if (!clubs[club]) {
-        clubs[club] = { total: 0, count: 0, players: [] };
-      }
-      clubs[club].total += score;
-      clubs[club].count += 1;
-      clubs[club].players.push({ name, score, tier });
-    }
-
-    const results = [];
-    for (const [club, info] of Object.entries(clubs)) {
-      const avg = info.count > 0 ? info.total / info.count : 0;
-      results.push({
-        club,
-        avg_score: Math.round(avg * 100) / 100,
-        player_count: info.count,
-        players: info.players.sort((a, b) => b.score - a.score),
-      });
-    }
-    results.sort((a, b) => b.avg_score - a.avg_score);
 
     return res.status(200).json({
       user_id: userId,
       file: latest.pathname,
       time_str: data.time_str || '',
       total_players: records.length,
-      clubs: results,
+      clubs: analyzeClubs(records),
     });
 
   } catch (err) {
     console.error('Analysis error:', err);
     return res.status(500).json({ error: 'analysis failed: ' + err.message });
   }
+}
+
+// 提取统计逻辑为独立函数
+function analyzeClubs(records) {
+  const clubs = {};
+  for (const r of records) {
+    const name = r.name || '';
+    const tier = r.tier || '';
+    const score = TIER_SCORE[tier] || 0;
+    let club = PLAYER_CLUB[name] || '其他';
+    if (!CLUB_IN_COUNT.includes(club)) club = '其他';
+
+    if (!clubs[club]) {
+      clubs[club] = { total: 0, count: 0, players: [] };
+    }
+    clubs[club].total += score;
+    clubs[club].count += 1;
+    clubs[club].players.push({ name, score, tier });
+  }
+
+  const results = [];
+  for (const [club, info] of Object.entries(clubs)) {
+    const avg = info.count > 0 ? info.total / info.count : 0;
+    results.push({
+      club,
+      avg_score: Math.round(avg * 100) / 100,
+      player_count: info.count,
+      players: info.players.sort((a, b) => b.score - a.score),
+    });
+  }
+  results.sort((a, b) => b.avg_score - a.avg_score);
+  return results;
 }
